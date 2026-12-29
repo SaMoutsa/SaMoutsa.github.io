@@ -1,4 +1,4 @@
-# Sara Moutsa, Front-End Developer
+# Sara Moutsa, WordPress & Front-End Developer
 
 Προσωπικό portfolio: https://samoutsa.github.io/
 
