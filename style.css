@@ -13,7 +13,8 @@ svg{width:12px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:
 header{position:sticky;top:0;z-index:5;background:#f3f4f7a8;-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border-bottom:1px solid #ffffffb3;display:flex;align-items:center;gap:32px;padding-block:14px}
 .brand{text-decoration:none;font-weight:700;line-height:1.25;margin-right:auto}
 .brand span{display:block;font-size:13px;font-weight:400}
-nav{display:flex;gap:6px}nav a{padding:10px 12px;text-decoration:none;font-size:15px;border-radius:99px}nav a:hover{background:#fff8}
+nav{display:flex;align-items:center;gap:6px}nav a{padding:10px 12px;text-decoration:none;font-size:15px;border-radius:99px}nav a:hover{background:#fff8}
+nav .lang{display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid #12151c40;font-weight:500}
 
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border:1.5px solid var(--ink);border-radius:99px;background:var(--ink);color:#fff;font:500 15px/1.2 'Geologica',system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:var(--navy);border-color:var(--navy);color:#fff}
@@ -101,7 +102,7 @@ footer{background:var(--coal);color:#d3d7df;display:flex;flex-wrap:wrap;justify-
   header .btn{display:none}
 }
 @media(max-width:560px){
-  header{gap:8px;padding-block:10px}nav{gap:0}nav a{padding:12px 8px;font-size:14px}.brand span{display:none}
+  header{gap:8px;padding-block:10px}nav{gap:0}nav a{padding:12px 5px;font-size:13px}nav .lang{width:40px;height:40px;padding:0;margin-left:3px}.brand{font-size:15px}.brand span{display:none}
   article{padding:12px}
   .list article{grid-template-columns:minmax(0,1fr);gap:14px}.list .screen{display:none}
   .list .info{grid-template-columns:minmax(0,1fr)}.list .type{grid-row:auto}.list .links{grid-area:auto;flex-direction:row;justify-content:flex-start;margin-top:12px}
